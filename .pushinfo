@@ -1,0 +1,7 @@
+{
+  "name": "readlines-benchmark-2023",
+  "tech": "benchmark",
+  "year": 2023,
+  "commitDate": "24-06-2023-15-06-16",
+  "description": "Бенчмарки различных способов чтения строк из больших файлов"
+}
